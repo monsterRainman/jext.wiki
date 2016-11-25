@@ -1,4 +1,4 @@
-MSelector 是因项目需要开发的一个简单的jquery 双向选择插件!
+# MSelector 是因项目需要开发的一个简单的jquery 双向选择插件!
 插件操作简单,界面清新,喜欢的可以直接拿去用.
 功能介绍:
 *  1.支持双击选择
@@ -6,9 +6,9 @@ MSelector 是因项目需要开发的一个简单的jquery 双向选择插件!
 *  3.支持本地数据以及远程数据
 *  4.允许自定义数据的键值对{key:value},默认对象[{id:1,name:''}]
 *  5.初始化方法
-  $.fn.DSelector('Init');
- 或 本地JSON数据
-  $.fn.Dselector('Init',{textField:'name',valueField:'id',localData:[]});
+   $.fn.DSelector('Init');
+   或 本地JSON数据
+   $.fn.Dselector('Init',{textField:'name',valueField:'id',localData:[]});
    或 使用远程数据
   $.fn.Dselector('Init',{textField:'name',valueField:'id',url:'data.php'});
 * 6.传值
